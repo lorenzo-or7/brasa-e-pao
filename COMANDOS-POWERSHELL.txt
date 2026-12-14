@@ -1,0 +1,11 @@
+# Execute na pasta EXTRAÍDA após criar o repositório público brasa-e-pao
+
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit: Brasa e Pao showcase"
+git remote add origin https://github.com/lorenzo-or7/brasa-e-pao.git
+git push -u origin main
+
+# No GitHub: Settings > Pages > Source: GitHub Actions
+# URL esperada: https://lorenzo-or7.github.io/brasa-e-pao/
